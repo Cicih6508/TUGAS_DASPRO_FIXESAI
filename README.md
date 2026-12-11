@@ -17,13 +17,18 @@ pelaksanaan ujian pilihan ganda secara digital.
 4. Jalankan perintah: python main.py
 ## Struktur Berkas
 main.py program utama (menu dosen dan mahasiswa)
-bank_soal modul pengelolaan bank soal
-otentikasi modul login dengan token akses
-ujian  modul pengerjaan soal
-penilaian modul penilaian dan rekap nilai
 bank_soal.csv data soal ujian
 token.txt daftar token akses yang valid
 rekap_nilai.csv hasil ujian seluruh mahasiswa
+Bantuan Alat dan Teknologi
+
+### Bantuan Tambahan
+
+Dalam pengembangan program ini, saya menggunakan bantuan Claude AI untuk membantu memperbaiki kode pada bagian pengerjaan soal esai. Perubahan dilakukan pada struktur percabangan dan indentasi di dalam fungsi `jalankan_sesi_ujian()`, khususnya pada bagian penanganan jawaban esai.
+
+Selain itu, dilakukan penyesuaian pada fungsi `kerjakan_soal_esai()` agar input kosong ketika peserta menekan Enter dapat diproses sebagai jawaban yang dilewati, bukan dianggap sebagai kesalahan. Perubahan tersebut bertujuan agar alur pengerjaan soal esai berjalan sesuai dengan kebutuhan program CBT.
+
+Karena pada  buku panduan halaman Skenario Uji 4.6 terdapat point mengerjakan soal tanpa esai dan bantuan tersebut berguna agar soal esai dapat di skip tanpa mengubah panduan yang lain.
 ## Tim Pengembang
 - Cicih Paramita    (6726600025) - Main python
                                  - Otentikasi python
