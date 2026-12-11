@@ -1,0 +1,16 @@
+id_soal,id_dosen,jenis,pertanyaan,opsi_a,opsi_b,opsi_c,opsi_d,kunci,bobot
+1,D01,PG,Fungsi bawaan Python untuk membaca input dari pengguna?,print(),input(),len(),int(),B,10
+3,D01,PG,Kata kunci perulangan dengan jumlah iterasi yang diketahui?,for,if,def,try,A,10
+4,D01,ESAI,Jelaskan perbedaan perulangan for dan while!,,,,,,20
+5,D02,PG,Struktur data yang menyimpan pasangan kunci dan nilai?,list,tuple,dictionary,set,C,10
+6,D02,PG,Modul bawaan Python untuk membaca berkas CSV?,csv,json,math,random,A,10
+7,D02,ESAI,Mengapa exception handling penting dalam sebuah program?,,,,,,20
+8,D01,ESAI,1. Jelaskan peran indentasi (indentation) dalam bahasa pemrograman Python dan apa dampaknya jika penulisan indentasi tidak konsisten dalam sebuah blok kode.,,,,,,20
+9,D01,ESAI,"1. Jelaskan perbedaan penggunaan perulangan for dan while di Python, lalu berikan contoh kasus sederhana kapan sebaiknya memilih salah satunya.",,,,,,20
+10,D02,ESAI,Mengapa proses pencarian data (lookup) menggunakan Set atau Dictionary jauh lebih cepat dibandingkan menggunakan List pada data berukuran besar?,,,,,,20
+11,D02,ESAI,"Jelaskan apa yang dimaksud dengan syntax error dan logic error, serta berikan contoh sederhana!",,,,,,12
+12,D02,ESAI,"1. Jelaskan perbedaan antara Tuple dan Set di Python dari segi urutan elemen, duplikasi data, dan kemampuan mengubah isinya (mutability).",,,,,,15
+13,D01,PG,Manakah bidang di bawah ini yang paling sering menggunakan Python sebagai salah satu alat utamanya?,Kecerdasan Buatan atau artificcial intelegent,Hardware Komputer,Mengatur Tegangan Listrik,Mencetak dokumen fisik,A,10
+14,D01,PG,Apa fungsi utama dari percabangan (if-else) dalam sebuah program?,Mengulang blok kode hingga kondisi tertentu terpenuhi,Menjalankan blok kode berbeda berdasarkan evaluasi kondisi benar atau salah,Menyimpan banyak nilai dalam satu variabel secara berurutan,Menghentikan eksekusi program secara paksa,B,10
+15,D02,ESAI,Apa fungsi utama dari percabangan (if-else) dalam sebuah program?,,,,,,10
+16,D01,PG,Sebutkan bahasa pemrograman?,python,csv,html,css,B,10
